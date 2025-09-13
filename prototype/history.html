@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>历史记录 - 作文批改</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="w-full h-full grid place-items-center p-6">
+    <div class="iphone-15">
+      <div class="ios-notch"></div>
+      <div class="statusbar text-xs text-gray-800">
+        <div class="font-semibold">9:41</div>
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-signal"></i>
+          <i class="fa-solid fa-wifi"></i>
+          <i class="fa-solid fa-battery-full"></i>
+        </div>
+      </div>
+
+      <div class="content-scroll">
+        <div class="px-4 py-3">
+          <div class="flex items-center justify-between mb-2">
+            <div class="text-lg font-semibold text-gray-900">历史批改</div>
+            <a href="./home.html" class="text-emerald-600 text-sm">回首页</a>
+          </div>
+          <div class="flex gap-2 mb-3">
+            <select class="flex-1 px-3 py-2 rounded-xl border border-gray-200 bg-white text-sm">
+              <option>全部年级</option>
+              <option>三年级</option>
+              <option>四年级</option>
+              <option>五年级</option>
+              <option>六年级</option>
+            </select>
+            <select class="w-32 px-3 py-2 rounded-xl border border-gray-200 bg-white text-sm">
+              <option>全部状态</option>
+              <option>已完成</option>
+              <option>进行中</option>
+            </select>
+          </div>
+
+          <div class="space-y-3 mb-24">
+            <a href="./review.html" class="flex gap-3 p-3 bg-white rounded-xl shadow ring-1 ring-gray-100">
+              <img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?q=80&w=600&auto=format&fit=crop" class="w-16 h-16 rounded-lg object-cover" alt="essay" />
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between">
+                  <div class="truncate font-medium text-gray-900">那次难忘的旅行</div>
+                  <span class="text-emerald-600 text-sm font-semibold">93分</span>
+                </div>
+                <div class="text-gray-500 text-xs">六年级 · 700字 · 2025-08-24</div>
+                <div class="flex items-center gap-2 mt-1 text-xs text-gray-600">
+                  <span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700">已完成</span>
+                  <span class="px-2 py-0.5 rounded-full bg-gray-50 text-gray-700">自然类</span>
+                </div>
+              </div>
+            </a>
+            <a href="./review.html" class="flex gap-3 p-3 bg-white rounded-xl shadow ring-1 ring-gray-100">
+              <img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?q=80&w=600&auto=format&fit=crop" class="w-16 h-16 rounded-lg object-cover" alt="essay" />
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between">
+                  <div class="truncate font-medium text-gray-900">我的家乡</div>
+                  <span class="text-emerald-600 text-sm font-semibold">87分</span>
+                </div>
+                <div class="text-gray-500 text-xs">四年级 · 500字 · 2025-08-18</div>
+                <div class="flex items-center gap-2 mt-1 text-xs text-gray-600">
+                  <span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700">已完成</span>
+                  <span class="px-2 py-0.5 rounded-full bg-gray-50 text-gray-700">写人记事</span>
+                </div>
+              </div>
+            </a>
+            <a href="./review.html" class="flex gap-3 p-3 bg-white rounded-xl shadow ring-1 ring-gray-100">
+              <img src="https://images.unsplash.com/photo-1472289065668-ce650ac443d2?q=80&w=600&auto=format&fit=crop" class="w-16 h-16 rounded-lg object-cover" alt="essay" />
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between">
+                  <div class="truncate font-medium text-gray-900">一次尝试</div>
+                  <span class="text-emerald-600 text-sm font-semibold">进行中</span>
+                </div>
+                <div class="text-gray-500 text-xs">五年级 · 600字 · 2025-09-12</div>
+                <div class="flex items-center gap-2 mt-1 text-xs text-gray-600">
+                  <span class="px-2 py-0.5 rounded-full bg-blue-50 text-blue-700">进行中</span>
+                  <span class="px-2 py-0.5 rounded-full bg-gray-50 text-gray-700">校园生活</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <nav class="tabbar px-6 grid grid-cols-5 items-center text-xs text-gray-500">
+        <a href="./home.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-house text-lg"></i>
+          <span>首页</span>
+        </a>
+        <a class="flex flex-col items-center text-emerald-600">
+          <i class="fa-solid fa-file-lines text-lg"></i>
+          <span>作文</span>
+        </a>
+        <a href="./recharge.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-bolt text-lg"></i>
+          <span>积分</span>
+        </a>
+        <a href="./settings.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-sliders text-lg"></i>
+          <span>设置</span>
+        </a>
+        <a href="./profile.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-user text-lg"></i>
+          <span>我的</span>
+        </a>
+      </nav>
+      <div class="ios-home-indicator"></div>
+    </div>
+  </body>
+  </html>
+

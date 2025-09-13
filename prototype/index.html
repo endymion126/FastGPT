@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>作文批改小程序 - 原型索引</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="min-h-screen p-6">
+    <header class="max-w-7xl mx-auto mb-6">
+      <h1 class="text-2xl font-semibold text-gray-900 mb-1">作文批改小程序 - 高保真原型</h1>
+      <p class="text-gray-600">所有页面以 iPhone 15 Pro 尺寸，通过 iframe 平铺展示，便于开发联调。</p>
+    </header>
+    <main class="max-w-7xl mx-auto iframe-grid">
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <div>
+          <div class="text-sm font-medium text-gray-700 mb-2">Home 首页</div>
+          <iframe src="./home.html" width="430" height="900"></iframe>
+        </div>
+        <div>
+          <div class="text-sm font-medium text-gray-700 mb-2">Review 批改报告</div>
+          <iframe src="./review.html" width="430" height="900"></iframe>
+        </div>
+        <div>
+          <div class="text-sm font-medium text-gray-700 mb-2">History 历史记录</div>
+          <iframe src="./history.html" width="430" height="900"></iframe>
+        </div>
+        <div>
+          <div class="text-sm font-medium text-gray-700 mb-2">Recharge 充值中心</div>
+          <iframe src="./recharge.html" width="430" height="900"></iframe>
+        </div>
+        <div>
+          <div class="text-sm font-medium text-gray-700 mb-2">Profile 我的</div>
+          <iframe src="./profile.html" width="430" height="900"></iframe>
+        </div>
+        <div>
+          <div class="text-sm font-medium text-gray-700 mb-2">Settings 设置</div>
+          <iframe src="./settings.html" width="430" height="900"></iframe>
+        </div>
+        <div>
+          <div class="text-sm font-medium text-gray-700 mb-2">Login 微信授权</div>
+          <iframe src="./login.html" width="430" height="900"></iframe>
+        </div>
+        <div>
+          <div class="text-sm font-medium text-gray-700 mb-2">Bind Phone 绑定手机号</div>
+          <iframe src="./bind-phone.html" width="430" height="900"></iframe>
+        </div>
+      </div>
+    </main>
+  </body>
+  </html>
+
