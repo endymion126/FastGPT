@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的 - 作文批改</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="w-full h-full grid place-items-center p-6">
+    <div class="iphone-15">
+      <div class="ios-notch"></div>
+      <div class="statusbar text-xs text-gray-800">
+        <div class="font-semibold">9:41</div>
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-signal"></i>
+          <i class="fa-solid fa-wifi"></i>
+          <i class="fa-solid fa-battery-full"></i>
+        </div>
+      </div>
+
+      <div class="content-scroll">
+        <div class="px-4 pt-4">
+          <div class="bg-white rounded-2xl shadow ring-1 ring-gray-100 p-4 flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop" class="w-14 h-14 rounded-full object-cover" alt="avatar" />
+            <div class="flex-1 min-w-0">
+              <div class="font-semibold text-gray-900 truncate">微信用户_晓晨</div>
+              <div class="text-xs text-gray-500">已绑定手机号：138****7261</div>
+            </div>
+            <a href="./bind-phone.html" class="px-3 py-1.5 rounded-full bg-gray-100 text-gray-800 text-xs">修改</a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-3 mt-3">
+            <a href="./recharge.html" class="bg-white rounded-2xl shadow ring-1 ring-gray-100 p-3 text-center">
+              <div class="text-gray-900 text-xl font-bold">23</div>
+              <div class="text-xs text-gray-500">积分</div>
+            </a>
+            <a href="./history.html" class="bg-white rounded-2xl shadow ring-1 ring-gray-100 p-3 text-center">
+              <div class="text-gray-900 text-xl font-bold">48</div>
+              <div class="text-xs text-gray-500">已批改</div>
+            </a>
+            <div class="bg-white rounded-2xl shadow ring-1 ring-gray-100 p-3 text-center">
+              <div class="text-gray-900 text-xl font-bold">4.9</div>
+              <div class="text-xs text-gray-500">评分满意度</div>
+            </div>
+          </div>
+
+          <div class="mt-4 bg-white rounded-2xl shadow ring-1 ring-gray-100 overflow-hidden">
+            <a href="./settings.html" class="flex items-center justify-between p-4 hover:bg-gray-50">
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-sliders text-gray-700"></i>
+                <div>
+                  <div class="text-gray-900">偏好设置</div>
+                  <div class="text-xs text-gray-500">年级、作文类型、建议风格</div>
+                </div>
+              </div>
+              <i class="fa-solid fa-chevron-right text-gray-400"></i>
+            </a>
+            <a href="./recharge.html" class="flex items-center justify-between p-4 hover:bg-gray-50 border-t border-gray-100">
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-bolt text-yellow-500"></i>
+                <div>
+                  <div class="text-gray-900">积分充值</div>
+                  <div class="text-xs text-gray-500">微信支付快速到账</div>
+                </div>
+              </div>
+              <i class="fa-solid fa-chevron-right text-gray-400"></i>
+            </a>
+            <a href="./bind-phone.html" class="flex items-center justify-between p-4 hover:bg-gray-50 border-t border-gray-100">
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-mobile-screen-button text-gray-700"></i>
+                <div>
+                  <div class="text-gray-900">绑定手机号</div>
+                  <div class="text-xs text-gray-500">用于登录与找回</div>
+                </div>
+              </div>
+              <i class="fa-solid fa-chevron-right text-gray-400"></i>
+            </a>
+            <a href="./login.html" class="flex items-center justify-between p-4 hover:bg-gray-50 border-t border-gray-100">
+              <div class="flex items-center gap-3">
+                <i class="fa-brands fa-weixin text-green-500"></i>
+                <div>
+                  <div class="text-gray-900">微信授权登录</div>
+                  <div class="text-xs text-gray-500">获取昵称与头像</div>
+                </div>
+              </div>
+              <i class="fa-solid fa-chevron-right text-gray-400"></i>
+            </a>
+          </div>
+
+          <div class="mt-4 mb-24 bg-white rounded-2xl shadow ring-1 ring-gray-100 p-4">
+            <div class="text-xs text-gray-500">
+              客服与帮助：工作日 9:00 - 18:00<br />
+              邮箱：support@example.com
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="tabbar px-6 grid grid-cols-5 items-center text-xs text-gray-500">
+        <a href="./home.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-house text-lg"></i>
+          <span>首页</span>
+        </a>
+        <a href="./history.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-file-lines text-lg"></i>
+          <span>作文</span>
+        </a>
+        <a href="./recharge.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-bolt text-lg"></i>
+          <span>积分</span>
+        </a>
+        <a href="./settings.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-sliders text-lg"></i>
+          <span>设置</span>
+        </a>
+        <a class="flex flex-col items-center text-emerald-600">
+          <i class="fa-solid fa-user text-lg"></i>
+          <span>我的</span>
+        </a>
+      </nav>
+      <div class="ios-home-indicator"></div>
+    </div>
+  </body>
+  </html>
+

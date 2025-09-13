@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>设置 - 作文批改</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="w-full h-full grid place-items-center p-6">
+    <div class="iphone-15">
+      <div class="ios-notch"></div>
+      <div class="statusbar text-xs text-gray-800">
+        <a href="./profile.html" class="flex items-center gap-1 text-gray-700"><i class="fa-solid fa-chevron-left"></i> 我的</a>
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-signal"></i>
+          <i class="fa-solid fa-wifi"></i>
+          <i class="fa-solid fa-battery-full"></i>
+        </div>
+      </div>
+
+      <div class="content-scroll">
+        <div class="px-4 pt-3">
+          <div class="text-lg font-semibold text-gray-900 mb-3">偏好设置</div>
+
+          <div class="bg-white rounded-2xl shadow ring-1 ring-gray-100 divide-y overflow-hidden">
+            <div class="p-4">
+              <label class="block text-sm text-gray-700">孩子年级</label>
+              <select class="mt-1 w-full px-3 py-2 rounded-xl border border-gray-200 bg-white text-sm">
+                <option>三年级</option>
+                <option selected>四年级</option>
+                <option>五年级</option>
+                <option>六年级</option>
+              </select>
+            </div>
+            <div class="p-4">
+              <label class="block text-sm text-gray-700">作文类型偏好</label>
+              <div class="mt-2 flex flex-wrap gap-2">
+                <button class="px-3 py-1.5 rounded-full bg-gray-100 text-gray-800 text-sm">写人</button>
+                <button class="px-3 py-1.5 rounded-full bg-gray-100 text-gray-800 text-sm">记事</button>
+                <button class="px-3 py-1.5 rounded-full bg-gray-100 text-gray-800 text-sm">写景</button>
+                <button class="px-3 py-1.5 rounded-full bg-gray-100 text-gray-800 text-sm">状物</button>
+              </div>
+            </div>
+            <div class="p-4">
+              <label class="block text-sm text-gray-700">AI 建议风格</label>
+              <div class="mt-2 grid grid-cols-3 gap-2 text-sm">
+                <label class="flex items-center gap-2 p-2 rounded-xl border border-gray-200">
+                  <input type="radio" name="tone" checked />
+                  温和鼓励
+                </label>
+                <label class="flex items-center gap-2 p-2 rounded-xl border border-gray-200">
+                  <input type="radio" name="tone" />
+                  严谨专业
+                </label>
+                <label class="flex items-center gap-2 p-2 rounded-xl border border-gray-200">
+                  <input type="radio" name="tone" />
+                  幽默风趣
+                </label>
+              </div>
+            </div>
+            <div class="p-4">
+              <label class="block text-sm text-gray-700">批改侧重</label>
+              <div class="mt-2 grid grid-cols-2 gap-2 text-sm">
+                <label class="flex items-center gap-2"><input type="checkbox" checked /> 结构与段落</label>
+                <label class="flex items-center gap-2"><input type="checkbox" checked /> 语法与标点</label>
+                <label class="flex items-center gap-2"><input type="checkbox" /> 立意与主题</label>
+                <label class="flex items-center gap-2"><input type="checkbox" /> 语言与修辞</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 mb-24">
+            <button class="w-full py-3 rounded-xl text-white font-semibold bg-gradient-to-r from-emerald-500 to-green-600 shadow">保存设置</button>
+            <div class="text-[11px] text-gray-500 mt-2 text-center">设置将影响评分维度与建议内容</div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="tabbar px-6 grid grid-cols-5 items-center text-xs text-gray-500">
+        <a href="./home.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-house text-lg"></i>
+          <span>首页</span>
+        </a>
+        <a href="./history.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-file-lines text-lg"></i>
+          <span>作文</span>
+        </a>
+        <a href="./recharge.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-bolt text-lg"></i>
+          <span>积分</span>
+        </a>
+        <a class="flex flex-col items-center text-emerald-600">
+          <i class="fa-solid fa-sliders text-lg"></i>
+          <span>设置</span>
+        </a>
+        <a href="./profile.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-user text-lg"></i>
+          <span>我的</span>
+        </a>
+      </nav>
+      <div class="ios-home-indicator"></div>
+    </div>
+  </body>
+  </html>
+

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>积分充值 - 作文批改</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="w-full h-full grid place-items-center p-6">
+    <div class="iphone-15">
+      <div class="ios-notch"></div>
+      <div class="statusbar text-xs text-gray-800">
+        <a href="./home.html" class="flex items-center gap-1 text-gray-700"><i class="fa-solid fa-chevron-left"></i> 返回</a>
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-signal"></i>
+          <i class="fa-solid fa-wifi"></i>
+          <i class="fa-solid fa-battery-full"></i>
+        </div>
+      </div>
+
+      <div class="content-scroll">
+        <div class="px-4 pt-3">
+          <div class="bg-gradient-to-br from-emerald-500 to-green-600 text-white rounded-2xl p-4 shadow">
+            <div class="text-sm opacity-90">当前积分</div>
+            <div class="text-3xl font-bold mt-1">23</div>
+            <div class="text-xs opacity-90 mt-1">每次批改消耗 1 积分</div>
+          </div>
+
+          <div class="mt-4">
+            <div class="text-gray-900 font-medium mb-2">快捷充值</div>
+            <div class="grid grid-cols-2 gap-3">
+              <button class="p-4 bg-white rounded-2xl shadow ring-1 ring-gray-100 text-left">
+                <div class="text-gray-900 font-semibold">¥9.9</div>
+                <div class="text-xs text-gray-500">10 积分</div>
+              </button>
+              <button class="p-4 bg-white rounded-2xl shadow ring-1 ring-gray-100 text-left">
+                <div class="text-gray-900 font-semibold">¥19.9</div>
+                <div class="text-xs text-gray-500">22 积分</div>
+                <div class="mt-2 inline-block px-2 py-0.5 text-emerald-700 bg-emerald-50 rounded-full text-[10px]">推荐</div>
+              </button>
+              <button class="p-4 bg-white rounded-2xl shadow ring-1 ring-gray-100 text-left">
+                <div class="text-gray-900 font-semibold">¥49.9</div>
+                <div class="text-xs text-gray-500">60 积分</div>
+              </button>
+              <button class="p-4 bg-white rounded-2xl shadow ring-1 ring-gray-100 text-left">
+                <div class="text-gray-900 font-semibold">¥99.0</div>
+                <div class="text-xs text-gray-500">130 积分</div>
+                <div class="mt-2 inline-block px-2 py-0.5 text-amber-800 bg-amber-100 rounded-full text-[10px]">限时加赠</div>
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <div class="text-gray-900 font-medium mb-2">支付方式</div>
+            <div class="bg-white rounded-2xl shadow ring-1 ring-gray-100 divide-y">
+              <label class="flex items-center gap-3 p-4">
+                <input type="radio" name="pay" checked />
+                <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=200&auto=format&fit=crop" class="w-7 h-7 rounded" alt="wxpay" />
+                <div class="flex-1">
+                  <div class="text-gray-900">微信支付</div>
+                  <div class="text-xs text-gray-500">极速到账，安全保障</div>
+                </div>
+              </label>
+              <label class="flex items-center gap-3 p-4 opacity-60">
+                <input type="radio" name="pay" disabled />
+                <i class="fa-brands fa-alipay text-blue-600 text-xl"></i>
+                <div class="flex-1">
+                  <div class="text-gray-900">支付宝（即将支持）</div>
+                  <div class="text-xs text-gray-500">敬请期待</div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="mt-4 mb-24">
+            <button class="w-full py-3 rounded-xl text-white font-semibold bg-gradient-to-r from-emerald-500 to-green-600 shadow">
+              <i class="fa-solid fa-shield-halved mr-1"></i> 立即支付
+            </button>
+            <div class="text-[11px] text-gray-500 mt-2 text-center">支付即视为同意《充值服务协议》</div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="tabbar px-6 grid grid-cols-5 items-center text-xs text-gray-500">
+        <a href="./home.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-house text-lg"></i>
+          <span>首页</span>
+        </a>
+        <a href="./history.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-file-lines text-lg"></i>
+          <span>作文</span>
+        </a>
+        <a class="flex flex-col items-center text-emerald-600">
+          <i class="fa-solid fa-bolt text-lg"></i>
+          <span>积分</span>
+        </a>
+        <a href="./settings.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-sliders text-lg"></i>
+          <span>设置</span>
+        </a>
+        <a href="./profile.html" class="flex flex-col items-center">
+          <i class="fa-solid fa-user text-lg"></i>
+          <span>我的</span>
+        </a>
+      </nav>
+      <div class="ios-home-indicator"></div>
+    </div>
+  </body>
+  </html>
+
